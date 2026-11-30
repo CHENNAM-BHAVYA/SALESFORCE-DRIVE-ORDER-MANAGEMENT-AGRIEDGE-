@@ -1,7 +1,10 @@
 # 🌱 AgriEdge – Salesforce Order Management System
 
+🎥 **Project Demo:** [Watch AgriEdge Demo Video](https://drive.google.com/file/d/11a9nI-2LtbdJ7H4yOebdp-JGEZmmOLeM/view?usp=sharing)
+
+📘 **Project Documentation:** [View Complete Project Documentation](https://docs.google.com/document/d/1zWg5XH5_jMeyZ8d3IQqJSI8cju37Y0Sm/edit?usp=sharing&ouid=109547594295023148738&rtpof=true&sd=true)
+
 A Salesforce-based Order Management System designed to manage customer orders, order items, inventory, shipments, and payment statuses in one centralized platform.
-asks.
 
 ## 🎯 Objectives
 
